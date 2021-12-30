@@ -16,4 +16,4 @@ The JSON server will use localhost: 8001 and the frontend will run on localhost:
 
 The JSON server is pulling data from hermits.json located in the data folder in src.
 
-Server code is still in process. Currently you can register, login and logout, but is buggy. Auth currently does not restrict the frontend routing. Server is written in express and uses MongoDB as the database. Notice the folder structure. if you are wanting to use the backend functionality, you need to be in the **root** folder, *not server or client*, and npm install.
+Server code is still in process. Currently you can register, login and logout, but is buggy. Auth currently does not restrict the frontend routing. Server is written in express and uses MongoDB as the database. Notice the folder structure. if you are wanting to use the backend functionality, you need to be in the **root** folder, *not server or client*, and run npm install.
