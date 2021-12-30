@@ -7,6 +7,7 @@ The server folder holds the code for the backend.
 
 Currently, the best and quickest way to get up and running for review of the site is to;
 
+## Quick Start
 after you unpack the zip file, cd into the client folder and run:
 1) npm install - this will install everything you need to have. Review the Package.json file to see what is being installed.
 2) npm run server - script in package.json that spins up the JSON server.
