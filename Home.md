@@ -4,7 +4,7 @@ Here you will find all the information about the app. From what it is to how it 
 ## Hermit Plus
 This app is for the hermit lovers everywhere. Think Netflix for Hermits. This app brings together all the hermits in one place so you can easily watch and be apart of the adventures. Here you will not only find the videos, but fan art and information about the hermits. The app will be built and released in stages. The first stage will be the basic app that presents the hermits video's in an organized way. Features will include:
 
-**Phase One**
+## Phase One
 
 * Auth
   * Register an account
